@@ -22,13 +22,11 @@ remote speech service.
 
 ## Quick start
 
-Use Node.js 24.22.3, pnpm 10.34.3 and [Git LFS](https://git-lfs.com/).
+Use Node.js 24.22.3 and pnpm 10.34.3. The bundled avatar and hand tracking assets are included in a standard clone.
 
 ```sh
-git lfs install
 git clone https://github.com/1849Harsh/volta-ai.git
 cd volta-ai
-git lfs pull
 ```
 
 ### Run the companion tests independently
@@ -74,7 +72,7 @@ tools. Neither the models nor Edge ship in this repository. See the
 ## Repository map
 
 ```text
-.github/                     Issue forms, pull request template and CI
+.github/                     Issue forms, pull request template and optional CI
 .figma/make/                 Managed web app lifecycle
 companion/                   Local Node service, standalone package and tests
 public/vision/               On-device hand tracking model and WASM runtime
@@ -85,6 +83,13 @@ src/components/              Agent state, workspace, hologram and gestures
 src/lib/telemetry.ts         Shared metric validation and health checks
 VOLTA.md                     Setup, operating limits and research references
 ```
+
+## Enable continuous integration
+
+The [GitHub Actions template](.github/companion-ci.yml) runs the standalone
+companion and telemetry tests on pushes and pull requests. A maintainer with
+workflow permissions can enable it by moving it to
+`.github/workflows/companion.yml` on the default branch.
 
 ## Scope
 

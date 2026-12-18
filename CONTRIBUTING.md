@@ -8,8 +8,7 @@ security issues.
 ## Development
 
 1. Fork the repository and create a focused branch.
-2. Follow the [setup instructions](README.md#quick-start). Fetch Git LFS
-   assets before working on the hologram or gestures.
+2. Follow the [setup instructions](README.md#quick-start).
 3. Keep browser code in `src/components`, shared validation in `src/lib`,
    and machine-specific operations in `companion`. Do not edit generated
    Payload types or CMS routes.
