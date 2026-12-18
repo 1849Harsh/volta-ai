@@ -1,0 +1,22 @@
+name: Companion and telemetry
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: '10.34.3'
+      - run: pnpm --dir companion install --ignore-workspace --frozen-lockfile
+      - run: pnpm --dir companion test

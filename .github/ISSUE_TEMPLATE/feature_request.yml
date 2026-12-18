@@ -1,0 +1,21 @@
+name: Feature request
+description: Propose a change to Volta.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome and how to verify it
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Permissions, privacy and rollback considerations
+      description: Describe any new data access, desktop actions or external services.
