@@ -1,0 +1,10 @@
+{
+  "description": "A local-first AI agent workspace for developers, combining holographic controls, task and document assistance, and real-time monitoring of agent activity and interface performance.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

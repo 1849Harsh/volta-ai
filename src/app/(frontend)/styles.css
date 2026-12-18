@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter/index.css';
+
+@theme {
+  --font-sans: 'Inter Variable', sans-serif;
+  --color-lilac: #bd9aff;
+  --color-mist: #a5a3b8;
+  --color-mint: #63e7b8;
+}
+
+@layer base {
+  body {
+    background: #08080f;
+    color-scheme: dark;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  button {
+    transition:
+      color 0.16s,
+      background-color 0.16s,
+      border-color 0.16s,
+      transform 0.16s;
+  }
+  button:disabled {
+    cursor: default;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #c29aff;
+    outline-offset: 3px;
+  }
+  button:not(:disabled):active {
+    transform: scale(0.97);
+  }
+  svg.lucide {
+    stroke-width: 1.7;
+    flex-shrink: 0;
+  }
+  dialog {
+    color: inherit;
+    margin: auto;
+  }
+  dialog::backdrop {
+    background: #030309ad;
+    backdrop-filter: blur(8px);
+  }
+  textarea,
+  input {
+    outline: none;
+  }
+  * {
+    scrollbar-color: #454053 transparent;
+    scrollbar-width: thin;
+  }
+}
+
+@keyframes soundwave {
+  to {
+    transform: scaleY(0.45);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font:
+    600 14px/1.2 system-ui,
+    sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}

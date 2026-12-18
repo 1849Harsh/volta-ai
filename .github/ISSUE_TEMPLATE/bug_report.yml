@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a reproducible problem without including private data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Do not post security issues here. See SECURITY.md for private reporting.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Component
+      options:
+        - Workspace
+        - Hologram or gestures
+        - Live diagnostics
+        - Ollama or companion
+        - Edge or Windows
+        - Documentation or setup
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic data. Omit private URLs, prompts and workspace exports.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, browser, revision and relevant runtime versions

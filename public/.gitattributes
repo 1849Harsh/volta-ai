@@ -1,0 +1,3 @@
+# Include all runtime bytes even when the parent project uses Git LFS.
+vision/vision_wasm_internal.wasm -filter -diff -merge -text
+volta.webp -filter -diff -merge -text
